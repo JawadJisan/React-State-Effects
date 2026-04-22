@@ -4,6 +4,9 @@ import Conditions from "./components/Conditions";
 import Forms from "./components/Forms";
 import LiftingStateUp from "./components/LiftingStateUp";
 import ShoppingApp from "./components/ProductCard";
+import Theme from "./components/Theme";
+import AllUsers from "./components/AllUsers";
+import RefHook from "./components/RefHook";
 
 const App = () => {
   const [count, setCount] = useState(0);
@@ -40,6 +43,16 @@ const App = () => {
     console.log(`Count changes to: ${count}`);
   }, [count]);
 
+  /* 
+  - useEffect
+  - conditional rendering
+  - lists & keys
+  - forms
+  - Lifting state up
+  - custom hooks
+  
+  */
+
   return (
     <div>
       <h1>Starting with useEffects</h1>
@@ -51,7 +64,14 @@ const App = () => {
       <LiftingStateUp />
 
       {/* Project */}
-      <ShoppingApp />
+      {/* <ShoppingApp /> */}
+
+      {/* Custome Hook Project */}
+      <Theme />
+      <AllUsers />
+
+      {/* useRef */}
+      <RefHook />
     </div>
   );
 };
